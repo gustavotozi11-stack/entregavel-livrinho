@@ -1,0 +1,9 @@
+MUNDO MÁGICO — V2
+Abra index.html ou hospede os arquivos deste ZIP em um site estático. Sem API de IA, sem envio de dados das crianças.
+72 retratos originais da prévia de capa do quiz, 4 opções de olhos via recoloração local.
+20 fundos natalinos distintos; nos demais temas, paisagens de biblioteca reaproveitadas com enquadramentos e composição variados. Retratos de cintura para cima têm pose fixa.
+20 páginas A4 com PDF gerado no navegador.
+Não inclui bloqueio pós-pagamento nem integração Cakto. Não publique como área paga antes de implementar autorização.
+
+
+V3: três bônus em PDF disponíveis após gerar o livro. Os dois conteúdos fixos estão embutidos em assets.js; o certificado é gerado localmente.

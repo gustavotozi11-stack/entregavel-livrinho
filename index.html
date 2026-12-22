@@ -124,7 +124,7 @@ function traceIllustration(ctx,height){
  const width=900,h=Math.round(height*width/W),small=document.createElement('canvas');small.width=width;small.height=h;
  const s=small.getContext('2d',{willReadFrequently:true});s.imageSmoothingQuality='high';s.drawImage(ctx.canvas,0,0,W,height,0,0,width,h);
  const im=s.getImageData(0,0,width,h);im.data.set(coloringOutlines(im.data,width,h));s.putImageData(im,0,0);
- ctx.save();ctx.fillStyle='#fff';ctx.fillRect(0,0,W,height);ctx.imageSmoothingQuality='high';ctx.drawImage(s,0,0,W,height);ctx.restore();
+ ctx.save();ctx.fillStyle='#fff';ctx.fillRect(0,0,W,height);ctx.imageSmoothingQuality='high';ctx.drawImage(small,0,0,W,height);ctx.restore();
 }
 function coloringStar(ctx,x,y,r){ctx.save();ctx.translate(x,y);ctx.beginPath();for(let j=0;j<10;j++){let a=-Math.PI/2+j*Math.PI/5,rad=j%2?r*.45:r;ctx.lineTo(Math.cos(a)*rad,Math.sin(a)*rad)}ctx.closePath();ctx.fillStyle='#fff';ctx.fill();ctx.strokeStyle='#000';ctx.lineWidth=4;ctx.stroke();ctx.restore()}
 function coloringCover(ctx,t){
